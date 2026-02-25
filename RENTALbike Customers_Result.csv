@@ -1,0 +1,6 @@
+CustomerID,FirstName,LastName,Email,Phone,DOB,PreferredLanguage,Address
+1,Sena,Boro,Sena@yahoo.com,156-459-7498,1980-06-09,Urdu,"75 Bravo Ave,NJ"
+3,Fera,Boro,Fera@yahoo.com,159-479-7000,1975-06-06,Chinease,"20 Safe Place,NY"
+4,Mina,Sare,Sar@yahoo.com,186-454-7428,1977-05-02,Spanish,"75 Bravo Ave,NJ"
+5,Soul,Top,Soul@yahoo.com,139-449-7050,1979-07-03,Russian," 74 Cool Ave,SA"
+86,Leo,Lake,Leo@yahoo.com,123-456-7890,1945-05-08,English,"123 Nice St,NY"

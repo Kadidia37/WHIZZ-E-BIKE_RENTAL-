@@ -1,0 +1,7 @@
+LocationID,LocationName,Address,City,State,Capacity
+1,"Midtown Manhattan","407 W 39th St","New York",NY,50
+2,"Jersey City Hub","150 Bay St","Jersey City",NJ,40
+3,"Philadelphia Center","1500 Market St",Philadelphia,PA,30
+4,"Chicago Downtown","200 N Michigan Ave",Chicago,IL,25
+5,"San Francisco Main","1 Market St","San Francisco",PA,55
+6,"DC Union Station","50 green Ave",Washington,DC,35

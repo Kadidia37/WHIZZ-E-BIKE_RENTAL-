@@ -1,0 +1,6 @@
+BikeID,ModelName,MaxSpeedMPH,BatteryCapacity,RangePerCharge,GPSTrackerID,CurrentStatus,LocationID
+1,Storm,20,40,500,GPS-31,Available,1
+2,Storm,20,60,600,GPS-67,Rented,1
+3,Storm-2,20,40,500,GPS-39,Available,2
+4,Tunder,20,50,600,GPS-61,"Under Maintenance",1
+5,Storm,20,60,700,GPS-45,Available,3

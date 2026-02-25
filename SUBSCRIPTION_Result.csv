@@ -1,0 +1,4 @@
+SubscriptionID,StartDate,EndDate,SubscriptionStatus,CustomerID,PlanID,BikeID,PickupLocationID
+22,2026-10-15,2027-10-15,Active,1,4,1,1
+23,2024-07-12,2025-07-12,Completed,3,5,2,2
+24,2025-12-15,2026-12-05,Cancelled,4,6,3,3
